@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran - Klinik Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <div class="logo-icon">🏥</div>
+        <div>
+            <h2>Klinik Sehat</h2>
+            <span>Medical Center</span>
+        </div>
+    </div>
+
+    <div class="menu-title">MENU UTAMA</div>
+
+    <a href="dashboard.html" class="menu">
+        <span>▣</span> Dashboard
+    </a>
+
+    <a href="pasien.html" class="menu">
+        <span>♙</span> Data Pasien
+    </a>
+
+    <a href="kunjungan.html" class="menu">
+        <span>▤</span> Kunjungan
+    </a>
+
+    <a href="pemeriksaan.html" class="menu">
+        <span>✚</span> Pemeriksaan
+    </a>
+
+    <a href="pembayaran.html" class="menu active">
+        <span>▣</span> Pembayaran
+    </a>
+
+    <a href="laporan.html" class="menu">
+        <span>▥</span> Laporan
+    </a>
+
+    <div class="menu-title">AKUN</div>
+
+    <a href="index.html" class="menu logout">
+        <span>⇥</span> Keluar
+    </a>
+
+</div>
+
+<div class="main-content">
+
+<header class="topbar">
+    <div>
+        <h1>Pembayaran</h1>
+        <p>Kelola transaksi pembayaran pasien</p>
+    </div>
+</header>
+
+<div class="page-card">
+
+    <div class="page-card-header">
+        <div>
+            <h2>Transaksi Pembayaran</h2>
+            <p>Riwayat pembayaran pasien</p>
+        </div>
+
+        <button class="primary-button">
+            + Pembayaran Baru
+        </button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Pasien</th>
+                <th>Jenis Layanan</th>
+                <th>Total Biaya</th>
+                <th>Metode</th>
+                <th>Status</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Andi Saputra</td>
+                <td>Pemeriksaan Umum</td>
+                <td><b>Rp 150.000</b></td>
+                <td>Cash</td>
+                <td><span class="badge done">Lunas</span></td>
+                <td><button class="action edit">Cetak</button></td>
+            </tr>
+
+            <tr>
+                <td>002</td>
+                <td>Siti Aminah</td>
+                <td>Pemeriksaan Umum</td>
+                <td><b>Rp 200.000</b></td>
+                <td>QRIS</td>
+                <td><span class="badge done">Lunas</span></td>
+                <td><button class="action edit">Cetak</button></td>
+            </tr>
+
+        </tbody>
+    </table>
+
+</div>
+
+</div>
+
+</body>
+</html>

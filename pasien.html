@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Pasien - Klinik Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <div class="logo-icon">🏥</div>
+        <div>
+            <h2>Klinik Sehat</h2>
+            <span>Medical Center</span>
+        </div>
+    </div>
+
+    <div class="menu-title">MENU UTAMA</div>
+
+    <a href="dashboard.html" class="menu">
+        <span>▣</span> Dashboard
+    </a>
+
+    <a href="pasien.html" class="menu active">
+        <span>♙</span> Data Pasien
+    </a>
+
+    <a href="kunjungan.html" class="menu">
+        <span>▤</span> Kunjungan
+    </a>
+
+    <a href="pemeriksaan.html" class="menu">
+        <span>✚</span> Pemeriksaan
+    </a>
+
+    <a href="pembayaran.html" class="menu">
+        <span>▣</span> Pembayaran
+    </a>
+
+    <a href="laporan.html" class="menu">
+        <span>▥</span> Laporan
+    </a>
+
+    <div class="menu-title">AKUN</div>
+
+    <a href="index.html" class="menu logout">
+        <span>⇥</span> Keluar
+    </a>
+
+</div>
+
+<div class="main-content">
+
+<header class="topbar">
+    <div>
+        <h1>Data Pasien</h1>
+        <p>Kelola informasi seluruh pasien klinik</p>
+    </div>
+
+    <div class="profile">
+        <div class="profile-avatar">A</div>
+        <div>
+            <b>Administrator</b>
+            <small>Admin Sistem</small>
+        </div>
+    </div>
+</header>
+
+<div class="page-card">
+
+    <div class="page-card-header">
+        <div>
+            <h2>Daftar Pasien</h2>
+            <p>Data pasien yang terdaftar di klinik</p>
+        </div>
+
+        <button class="primary-button" onclick="openModal()">
+            + Tambah Pasien
+        </button>
+    </div>
+
+    <div class="search-box">
+        🔍
+        <input type="text" placeholder="Cari nama pasien atau NIK...">
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>NIK</th>
+                <th>Nama Pasien</th>
+                <th>Jenis Kelamin</th>
+                <th>No. Telepon</th>
+                <th>Alamat</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>3374012345670001</td>
+                <td><b>Andi Saputra</b></td>
+                <td>Laki-laki</td>
+                <td>08123456789</td>
+                <td>Semarang</td>
+                <td>
+                    <button class="action edit">Edit</button>
+                    <button class="action delete">Hapus</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>3374012345670002</td>
+                <td><b>Siti Aminah</b></td>
+                <td>Perempuan</td>
+                <td>08234567890</td>
+                <td>Semarang</td>
+                <td>
+                    <button class="action edit">Edit</button>
+                    <button class="action delete">Hapus</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>3374012345670003</td>
+                <td><b>Joko Widodo</b></td>
+                <td>Laki-laki</td>
+                <td>08345678901</td>
+                <td>Demak</td>
+                <td>
+                    <button class="action edit">Edit</button>
+                    <button class="action delete">Hapus</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+</div>
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+            <h2>Tambah Pasien Baru</h2>
+            <button onclick="closeModal()">×</button>
+        </div>
+
+        <label>NIK</label>
+        <input type="text" placeholder="Masukkan NIK">
+
+        <label>Nama Lengkap</label>
+        <input type="text" placeholder="Masukkan nama pasien">
+
+        <label>Jenis Kelamin</label>
+        <select>
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+        </select>
+
+        <label>Tanggal Lahir</label>
+        <input type="date">
+
+        <label>Alamat</label>
+        <textarea placeholder="Masukkan alamat"></textarea>
+
+        <label>No. Telepon</label>
+        <input type="text" placeholder="Masukkan nomor telepon">
+
+        <button class="primary-button full" onclick="savePatient()">
+            Simpan Data
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

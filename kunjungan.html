@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kunjungan - Klinik Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <div class="logo-icon">🏥</div>
+        <div>
+            <h2>Klinik Sehat</h2>
+            <span>Medical Center</span>
+        </div>
+    </div>
+
+    <div class="menu-title">MENU UTAMA</div>
+
+    <a href="dashboard.html" class="menu">
+        <span>▣</span> Dashboard
+    </a>
+
+    <a href="pasien.html" class="menu">
+        <span>♙</span> Data Pasien
+    </a>
+
+    <a href="kunjungan.html" class="menu active">
+        <span>▤</span> Kunjungan
+    </a>
+
+    <a href="pemeriksaan.html" class="menu">
+        <span>✚</span> Pemeriksaan
+    </a>
+
+    <a href="pembayaran.html" class="menu">
+        <span>▣</span> Pembayaran
+    </a>
+
+    <a href="laporan.html" class="menu">
+        <span>▥</span> Laporan
+    </a>
+
+    <div class="menu-title">AKUN</div>
+
+    <a href="index.html" class="menu logout">
+        <span>⇥</span> Keluar
+    </a>
+
+</div>
+
+<div class="main-content">
+
+<header class="topbar">
+    <div>
+        <h1>Kunjungan & Antrean</h1>
+        <p>Kelola pendaftaran dan antrean pasien</p>
+    </div>
+</header>
+
+<div class="page-card">
+
+    <div class="page-card-header">
+        <div>
+            <h2>Daftar Kunjungan</h2>
+            <p>Data kunjungan pasien hari ini</p>
+        </div>
+
+        <button class="primary-button">
+            + Daftar Kunjungan
+        </button>
+    </div>
+
+    <div class="filter-row">
+
+        <input type="date">
+
+        <select>
+            <option>Semua Dokter</option>
+            <option>dr. Budi Santoso</option>
+            <option>dr. Rina Sari</option>
+        </select>
+
+        <select>
+            <option>Semua Status</option>
+            <option>Menunggu</option>
+            <option>Diperiksa</option>
+            <option>Selesai</option>
+        </select>
+
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No. Antrean</th>
+                <th>Pasien</th>
+                <th>Dokter</th>
+                <th>Tanggal</th>
+                <th>Keluhan</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td><b>A-001</b></td>
+                <td>Andi Saputra</td>
+                <td>dr. Budi Santoso</td>
+                <td>17 Juli 2026</td>
+                <td>Demam dan batuk</td>
+                <td><span class="badge waiting">Menunggu</span></td>
+            </tr>
+
+            <tr>
+                <td><b>A-002</b></td>
+                <td>Siti Aminah</td>
+                <td>dr. Rina Sari</td>
+                <td>17 Juli 2026</td>
+                <td>Sakit kepala</td>
+                <td><span class="badge process">Diperiksa</span></td>
+            </tr>
+
+            <tr>
+                <td><b>A-003</b></td>
+                <td>Joko Widodo</td>
+                <td>dr. Budi Santoso</td>
+                <td>17 Juli 2026</td>
+                <td>Kontrol</td>
+                <td><span class="badge done">Selesai</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+</div>
+
+</body>
+</html>

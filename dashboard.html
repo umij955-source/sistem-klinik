@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Klinik Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <div class="logo-icon">🏥</div>
+        <div>
+            <h2>Klinik Sehat</h2>
+            <span>Medical Center</span>
+        </div>
+    </div>
+
+    <div class="menu-title">MENU UTAMA</div>
+
+    <a href="dashboard.html" class="menu active">
+        <span>▣</span> Dashboard
+    </a>
+
+    <a href="pasien.html" class="menu">
+        <span>♙</span> Data Pasien
+    </a>
+
+    <a href="kunjungan.html" class="menu">
+        <span>▤</span> Kunjungan
+    </a>
+
+    <a href="pemeriksaan.html" class="menu">
+        <span>✚</span> Pemeriksaan
+    </a>
+
+    <a href="pembayaran.html" class="menu">
+        <span>▣</span> Pembayaran
+    </a>
+
+    <a href="laporan.html" class="menu">
+        <span>▥</span> Laporan
+    </a>
+
+    <div class="menu-title">AKUN</div>
+
+    <a href="index.html" class="menu logout">
+        <span>⇥</span> Keluar
+    </a>
+
+</div>
+
+<div class="main-content">
+
+    <header class="topbar">
+        <div>
+            <h1>Dashboard</h1>
+            <p>Selamat datang di Sistem Informasi Klinik</p>
+        </div>
+
+        <div class="profile">
+            <div class="profile-avatar">A</div>
+            <div>
+                <b>Administrator</b>
+                <small>Admin Sistem</small>
+            </div>
+        </div>
+    </header>
+
+    <section class="stat-grid">
+
+        <div class="stat-card blue">
+            <div>
+                <p>Total Pasien</p>
+                <h2>1.248</h2>
+                <span>↑ 12% dari bulan lalu</span>
+            </div>
+            <div class="stat-icon">♙</div>
+        </div>
+
+        <div class="stat-card green">
+            <div>
+                <p>Kunjungan Hari Ini</p>
+                <h2>86</h2>
+                <span>↑ 8% dari kemarin</span>
+            </div>
+            <div class="stat-icon">▤</div>
+        </div>
+
+        <div class="stat-card orange">
+            <div>
+                <p>Menunggu</p>
+                <h2>24</h2>
+                <span>Pasien dalam antrean</span>
+            </div>
+            <div class="stat-icon">◷</div>
+        </div>
+
+        <div class="stat-card purple">
+            <div>
+                <p>Pendapatan Hari Ini</p>
+                <h2>Rp 8,4 Jt</h2>
+                <span>↑ 15% dari kemarin</span>
+            </div>
+            <div class="stat-icon">Rp</div>
+        </div>
+
+    </section>
+
+    <section class="dashboard-grid">
+
+        <div class="content-card">
+            <div class="card-header">
+                <h2>Antrean Pasien Hari Ini</h2>
+                <a href="kunjungan.html">Lihat Semua →</a>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No. Antrean</th>
+                        <th>Nama Pasien</th>
+                        <th>Dokter</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><b>A-001</b></td>
+                        <td>Andi Saputra</td>
+                        <td>dr. Budi Santoso</td>
+                        <td><span class="badge waiting">Menunggu</span></td>
+                    </tr>
+
+                    <tr>
+                        <td><b>A-002</b></td>
+                        <td>Siti Aminah</td>
+                        <td>dr. Rina Sari</td>
+                        <td><span class="badge process">Diperiksa</span></td>
+                    </tr>
+
+                    <tr>
+                        <td><b>A-003</b></td>
+                        <td>Joko Widodo</td>
+                        <td>dr. Budi Santoso</td>
+                        <td><span class="badge done">Selesai</span></td>
+                    </tr>
+
+                    <tr>
+                        <td><b>A-004</b></td>
+                        <td>Dewi Lestari</td>
+                        <td>dr. Rina Sari</td>
+                        <td><span class="badge waiting">Menunggu</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="content-card">
+            <div class="card-header">
+                <h2>Aksi Cepat</h2>
+            </div>
+
+            <div class="quick-actions">
+
+                <a href="pasien.html" class="quick-action">
+                    <div class="quick-icon blue-icon">♙</div>
+                    <div>
+                        <b>Tambah Pasien</b>
+                        <small>Daftarkan pasien baru</small>
+                    </div>
+                </a>
+
+                <a href="kunjungan.html" class="quick-action">
+                    <div class="quick-icon green-icon">▤</div>
+                    <div>
+                        <b>Daftar Kunjungan</b>
+                        <small>Buat antrean baru</small>
+                    </div>
+                </a>
+
+                <a href="pemeriksaan.html" class="quick-action">
+                    <div class="quick-icon orange-icon">✚</div>
+                    <div>
+                        <b>Pemeriksaan</b>
+                        <small>Input hasil pemeriksaan</small>
+                    </div>
+                </a>
+
+                <a href="laporan.html" class="quick-action">
+                    <div class="quick-icon purple-icon">▥</div>
+                    <div>
+                        <b>Lihat Laporan</b>
+                        <small>Analisis data klinik</small>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+
+    </section>
+
+</div>
+
+</body>
+</html>

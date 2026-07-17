@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemeriksaan - Klinik Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <div class="logo-icon">🏥</div>
+        <div>
+            <h2>Klinik Sehat</h2>
+            <span>Medical Center</span>
+        </div>
+    </div>
+
+    <div class="menu-title">MENU UTAMA</div>
+
+    <a href="dashboard.html" class="menu">
+        <span>▣</span> Dashboard
+    </a>
+
+    <a href="pasien.html" class="menu">
+        <span>♙</span> Data Pasien
+    </a>
+
+    <a href="kunjungan.html" class="menu">
+        <span>▤</span> Kunjungan
+    </a>
+
+    <a href="pemeriksaan.html" class="menu active">
+        <span>✚</span> Pemeriksaan
+    </a>
+
+    <a href="pembayaran.html" class="menu">
+        <span>▣</span> Pembayaran
+    </a>
+
+    <a href="laporan.html" class="menu">
+        <span>▥</span> Laporan
+    </a>
+
+    <div class="menu-title">AKUN</div>
+
+    <a href="index.html" class="menu logout">
+        <span>⇥</span> Keluar
+    </a>
+
+</div>
+
+<div class="main-content">
+
+<header class="topbar">
+    <div>
+        <h1>Pemeriksaan Pasien</h1>
+        <p>Input hasil pemeriksaan dan diagnosis pasien</p>
+    </div>
+</header>
+
+<div class="form-layout">
+
+    <div class="page-card">
+
+        <h2>Data Pemeriksaan</h2>
+
+        <label>Pasien</label>
+        <select>
+            <option>Andi Saputra - A-001</option>
+            <option>Siti Aminah - A-002</option>
+        </select>
+
+        <label>Keluhan Pasien</label>
+        <textarea placeholder="Masukkan keluhan pasien..."></textarea>
+
+        <label>Hasil Pemeriksaan</label>
+        <textarea placeholder="Masukkan hasil pemeriksaan..."></textarea>
+
+        <label>Diagnosis</label>
+        <textarea placeholder="Masukkan diagnosis..."></textarea>
+
+        <label>Tindakan</label>
+        <textarea placeholder="Masukkan tindakan yang dilakukan..."></textarea>
+
+        <button class="primary-button">
+            Simpan Pemeriksaan
+        </button>
+
+    </div>
+
+    <div class="page-card">
+
+        <h2>Resep Obat</h2>
+
+        <label>Nama Obat</label>
+        <input type="text" placeholder="Contoh: Paracetamol">
+
+        <label>Dosis</label>
+        <input type="text" placeholder="Contoh: 3 x 1 tablet">
+
+        <label>Jumlah</label>
+        <input type="number" placeholder="Jumlah obat">
+
+        <button class="secondary-button">
+            + Tambah Obat
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>

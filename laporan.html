@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan - Klinik Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <div class="logo-icon">🏥</div>
+        <div>
+            <h2>Klinik Sehat</h2>
+            <span>Medical Center</span>
+        </div>
+    </div>
+
+    <div class="menu-title">MENU UTAMA</div>
+
+    <a href="dashboard.html" class="menu">
+        <span>▣</span> Dashboard
+    </a>
+
+    <a href="pasien.html" class="menu">
+        <span>♙</span> Data Pasien
+    </a>
+
+    <a href="kunjungan.html" class="menu">
+        <span>▤</span> Kunjungan
+    </a>
+
+    <a href="pemeriksaan.html" class="menu">
+        <span>✚</span> Pemeriksaan
+    </a>
+
+    <a href="pembayaran.html" class="menu">
+        <span>▣</span> Pembayaran
+    </a>
+
+    <a href="laporan.html" class="menu active">
+        <span>▥</span> Laporan
+    </a>
+
+    <div class="menu-title">AKUN</div>
+
+    <a href="index.html" class="menu logout">
+        <span>⇥</span> Keluar
+    </a>
+
+</div>
+
+<div class="main-content">
+
+<header class="topbar">
+    <div>
+        <h1>Laporan Klinik</h1>
+        <p>Informasi laporan kunjungan dan pendapatan</p>
+    </div>
+</header>
+
+<section class="stat-grid">
+
+    <div class="stat-card blue">
+        <div>
+            <p>Total Kunjungan</p>
+            <h2>1.248</h2>
+        </div>
+        <div class="stat-icon">▤</div>
+    </div>
+
+    <div class="stat-card green">
+        <div>
+            <p>Pasien Selesai</p>
+            <h2>1.120</h2>
+        </div>
+        <div class="stat-icon">✓</div>
+    </div>
+
+    <div class="stat-card purple">
+        <div>
+            <p>Total Pendapatan</p>
+            <h2>Rp 125 Jt</h2>
+        </div>
+        <div class="stat-icon">Rp</div>
+    </div>
+
+</section>
+
+<div class="page-card">
+
+    <div class="page-card-header">
+        <div>
+            <h2>Laporan Bulanan</h2>
+            <p>Rekapitulasi data klinik</p>
+        </div>
+
+        <button class="primary-button" onclick="window.print()">
+            🖨 Cetak Laporan
+        </button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Bulan</th>
+                <th>Jumlah Kunjungan</th>
+                <th>Pasien Selesai</th>
+                <th>Total Pendapatan</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Januari 2026</td>
+                <td>320</td>
+                <td>295</td>
+                <td>Rp 32.000.000</td>
+            </tr>
+
+            <tr>
+                <td>Februari 2026</td>
+                <td>350</td>
+                <td>328</td>
+                <td>Rp 35.000.000</td>
+            </tr>
+
+            <tr>
+                <td>Maret 2026</td>
+                <td>378</td>
+                <td>350</td>
+                <td>Rp 38.000.000</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+</div>
+
+</div>
+
+</body>
+</html>
